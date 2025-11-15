@@ -1,0 +1,19 @@
+{
+  "blogs": [
+    {
+      "id": "169d",
+      "title": "Cat",
+      "body": "A cat is a small, carnivorous mammal from the family Felidae"
+    },
+    {
+      "id": "e377",
+      "title": "Car",
+      "body": "A four wheeler "
+    },
+    {
+      "id": "71f8",
+      "title": "Bike",
+      "body": "A two wheeler"
+    }
+  ]
+}
